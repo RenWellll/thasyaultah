@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun Sayang! 🎉</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Confetti JS -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Intro Screen (Gift/Envelope) -->
+    <div id="intro-screen" class="screen active">
+        <div class="intro-content">
+            <h1 class="glow-text">Ada hadiah spesial untukmu...</h1>
+            <p>Ketuk kotak hadiah di bawah ini ya!</p>
+            <div class="gift-box" id="open-gift-btn">
+                <div class="gift-lid"></div>
+                <div class="gift-body">
+                    <div class="gift-ribbon-v"></div>
+                    <div class="gift-ribbon-h"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Screen -->
+    <div id="main-screen" class="screen hidden">
+        <div class="stars"></div>
+        <div class="container">
+            <!-- Header Section -->
+            <header class="hero">
+                <h2 class="subtitle">Happy Birthday</h2>
+                <h1 class="title">Sayangku! ❤️</h1>
+            </header>
+
+            <!-- Memory / Photo Section (Gallery) -->
+            <section class="polaroid-gallery">
+                <div class="polaroid-track">
+                    <!-- Polaroid 1 -->
+                    <div class="polaroid">
+                        <div class="polaroid-image">
+                            <img src="WhatsApp Image 2026-03-10 at 21.37.27 (1).jpeg" alt="Foto 1">
+                        </div>
+                        <div class="polaroid-caption">
+                            Senyum pertamamu ✨
+                        </div>
+                    </div>
+
+                    <!-- Polaroid 2 -->
+                    <div class="polaroid">
+                        <div class="polaroid-image">
+                            <img src="WhatsApp Image 2026-03-10 at 21.37.27.jpeg" alt="Foto 2">
+                        </div>
+                        <div class="polaroid-caption">
+                            Momen indah kita ❤️
+                        </div>
+                    </div>
+
+                    <!-- Polaroid 3 -->
+                    <div class="polaroid">
+                        <div class="polaroid-image">
+                            <img src="WhatsApp Image 2026-03-10 at 21.37.28.jpeg" alt="Foto 3">
+                        </div>
+                        <div class="polaroid-caption">
+                            Selalu bersama 🥰
+                        </div>
+                    </div>
+
+                    <!-- Polaroid 4 -->
+                    <div class="polaroid">
+                        <div class="polaroid-image">
+                            <img src="WhatsApp Image 2026-03-10 at 21.37.02.jpeg" alt="Foto 4">
+                        </div>
+                        <div class="polaroid-caption">
+                            Penuh cinta 💕
+                        </div>
+                    </div>
+
+                    <!-- Polaroid 5 -->
+                    <div class="polaroid">
+                        <div class="polaroid-image">
+                            <img src="1771518323750.png" alt="Foto 5">
+                        </div>
+                        <div class="polaroid-caption">
+                            Hari yang manis 🎂
+                        </div>
+                    </div>
+
+                    <!-- Polaroid 6 -->
+                    <div class="polaroid">
+                        <div class="polaroid-image">
+                            <img src="XHT ©20260219_225305_lmc_8.4.jpg" alt="Foto 6">
+                        </div>
+                        <div class="polaroid-caption">
+                            Tak terlupakan 🌟
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Message Section -->
+            <section class="message-card">
+                <div class="glass-panel">
+                    <h3>Pesan Spesial Untukmu 💌</h3>
+                    <p class="message-text">
+                        Selamat ulang tahun untuk orang yang paling berharga dalam hidupku.
+                        Terima kasih sudah menjadi pasangan yang luar biasa, yang selalu ada di setiap suka dan duka.
+                        Semoga di usia yang baru ini, semua impianmu tercapai, selalu diberikan kesehatan,
+                        dan kita bisa terus mengukir kenangan indah bersama.
+                        <br><br>
+                        Aku sangat bersyukur memilikimu. I love you more than words can say! 🥰
+                    </p>
+                </div>
+            </section>
+
+            <!-- Floating Hearts Container -->
+            <div id="hearts-container"></div>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="hbd-song" src="hbd.mp3" preload="auto"></audio>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
